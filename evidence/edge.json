@@ -1,0 +1,174 @@
+[
+ {
+  "absorbed": 0,
+  "aim": 0,
+  "angle": 0,
+  "beam": [],
+  "bullets": [],
+  "elapsed": 0,
+  "events": [
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "篝火落位"
+   ],
+   [
+    0,
+    "建成风棚"
+   ]
+  ],
+  "fires": [
+   0
+  ],
+  "flash": 0,
+  "frame": 0,
+  "gather": 2,
+  "graze": 0,
+  "heat": 2,
+  "hp": 3,
+  "inv": 0,
+  "lit": [],
+  "mode": "ranked",
+  "night": false,
+  "note": "至少需要 3 木材",
+  "paused": false,
+  "phase": "play",
+  "player": [
+   128,
+   274
+  ],
+  "resolved": [],
+  "score": 0,
+  "shelter": 1,
+  "shield": false,
+  "site": 0,
+  "stage": 0,
+  "temp": 12,
+  "wave": 0,
+  "wind": 1,
+  "wood": 1
+ },
+ {
+  "absorbed": 0,
+  "aim": 0,
+  "angle": 0,
+  "beam": [],
+  "bullets": [],
+  "elapsed": 0,
+  "events": [
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "篝火落位"
+   ],
+   [
+    0,
+    "建成风棚"
+   ],
+   [
+    0,
+    "拆解返还 2"
+   ]
+  ],
+  "fires": [],
+  "flash": 0,
+  "frame": 0,
+  "gather": 2,
+  "graze": 0,
+  "heat": 0,
+  "hp": 3,
+  "inv": 0,
+  "lit": [],
+  "mode": "ranked",
+  "night": false,
+  "note": "拆解返还 2",
+  "paused": false,
+  "phase": "play",
+  "player": [
+   128,
+   274
+  ],
+  "resolved": [],
+  "score": 0,
+  "shelter": 1,
+  "shield": false,
+  "site": 0,
+  "stage": 0,
+  "temp": 12,
+  "wave": 0,
+  "wind": 1,
+  "wood": 3
+ },
+ {
+  "absorbed": 0,
+  "aim": 0,
+  "angle": 0,
+  "beam": [],
+  "bullets": [],
+  "elapsed": 0,
+  "events": [
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "采集 +3"
+   ],
+   [
+    0,
+    "篝火落位"
+   ],
+   [
+    0,
+    "建成风棚"
+   ],
+   [
+    0,
+    "拆解返还 2"
+   ]
+  ],
+  "fires": [],
+  "flash": 0,
+  "frame": 0,
+  "gather": 2,
+  "graze": 0,
+  "heat": 0,
+  "hp": 3,
+  "inv": 0,
+  "lit": [],
+  "mode": "ranked",
+  "night": false,
+  "note": "此处没有篝火",
+  "paused": false,
+  "phase": "play",
+  "player": [
+   128,
+   274
+  ],
+  "resolved": [],
+  "score": 0,
+  "shelter": 1,
+  "shield": false,
+  "site": 0,
+  "stage": 0,
+  "temp": 12,
+  "wave": 0,
+  "wind": 1,
+  "wood": 3
+ }
+]

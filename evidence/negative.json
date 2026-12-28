@@ -1,0 +1,2721 @@
+{
+  "checks": [
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "frame": 0,
+      "id": "R5.pause",
+      "ok": true,
+      "step": 3
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "frame": 1,
+      "id": "R5.resume",
+      "ok": true,
+      "step": 5
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.twice",
+      "ok": true,
+      "step": 6
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "frame": 0,
+      "id": "R5.single",
+      "ok": true,
+      "step": 7
+    },
+    {
+      "actual": 1,
+      "expected": 2,
+      "frame": 0,
+      "id": "R2.boundary",
+      "ok": false,
+      "step": 12
+    },
+    {
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "frame": 0,
+      "id": "R1.cost",
+      "ok": true,
+      "step": 12
+    },
+    {
+      "actual": [
+        1,
+        3,
+        0,
+        3,
+        0
+      ],
+      "expected": [
+        1,
+        3,
+        0,
+        3,
+        0
+      ],
+      "frame": 0,
+      "id": "R6.once",
+      "ok": true,
+      "step": 15
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 0,
+      "id": "R6.cold",
+      "ok": true,
+      "step": 17
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "frame": 0,
+      "id": "R6.turn",
+      "ok": true,
+      "step": 18
+    },
+    {
+      "actual": [
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        2
+      ],
+      "frame": 0,
+      "id": "R6.restore",
+      "ok": true,
+      "step": 20
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "frame": 0,
+      "id": "R6.order",
+      "ok": true,
+      "step": 25
+    },
+    {
+      "actual": "lost",
+      "expected": "lost",
+      "frame": 180,
+      "id": "R5.loss",
+      "ok": true,
+      "step": 28
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 180,
+        "events": [
+          [
+            0,
+            "进入夜晚"
+          ],
+          [
+            60,
+            "温度 7"
+          ],
+          [
+            120,
+            "温度 2"
+          ],
+          [
+            180,
+            "温度 -3"
+          ],
+          [
+            180,
+            "失温"
+          ]
+        ],
+        "fires": [],
+        "flash": 0,
+        "frame": 180,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": true,
+        "note": "失温",
+        "paused": false,
+        "phase": "lost",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": -3,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 180,
+        "events": [
+          [
+            0,
+            "进入夜晚"
+          ],
+          [
+            60,
+            "温度 7"
+          ],
+          [
+            120,
+            "温度 2"
+          ],
+          [
+            180,
+            "温度 -3"
+          ],
+          [
+            180,
+            "失温"
+          ]
+        ],
+        "fires": [],
+        "flash": 0,
+        "frame": 180,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": true,
+        "note": "失温",
+        "paused": false,
+        "phase": "lost",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": -3,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 180,
+      "id": "R5.freeze",
+      "ok": true,
+      "step": 30
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.reset",
+      "ok": true,
+      "step": 31
+    },
+    {
+      "actual": "won",
+      "expected": "won",
+      "frame": 360,
+      "id": "R1.win",
+      "ok": true,
+      "step": 40
+    },
+    {
+      "actual": [
+        true,
+        124
+      ],
+      "expected": [
+        true,
+        124
+      ],
+      "frame": 360,
+      "id": "R5.lock",
+      "ok": true,
+      "step": 41
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "frame": 360,
+      "id": "R3.first",
+      "ok": true,
+      "step": 41
+    },
+    {
+      "actual": [
+        1,
+        124
+      ],
+      "expected": [
+        1,
+        124
+      ],
+      "frame": 360,
+      "id": "R3.training",
+      "ok": true,
+      "step": 51
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "frame": 360,
+      "id": "R3.repeat",
+      "ok": true,
+      "step": 61
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "frame": 360,
+      "id": "R3.second",
+      "ok": true,
+      "step": 71
+    },
+    {
+      "actual": [
+        3,
+        "won"
+      ],
+      "expected": [
+        3,
+        "won"
+      ],
+      "frame": 360,
+      "id": "R3.final",
+      "ok": true,
+      "step": 81
+    },
+    {
+      "actual": [
+        -1,
+        "won"
+      ],
+      "expected": [
+        -1,
+        "won"
+      ],
+      "frame": 180,
+      "id": "R4.replay",
+      "ok": true,
+      "step": 84
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 180,
+      "id": "R4.change",
+      "ok": true,
+      "step": 84
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 180,
+      "id": "R4.inspect",
+      "ok": true,
+      "step": 85
+    }
+  ],
+  "edge": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 2,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "拆解返还 2"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 2,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "拆解返还 2",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 3
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "拆解返还 2"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 2,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "此处没有篝火",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 3
+    }
+  ],
+  "failure": [
+    [
+      "ranked",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ]
+  ],
+  "firstDifference": -1,
+  "firstMutation": 0,
+  "inputs": [
+    [
+      "pause",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "wait",
+      90
+    ],
+    [
+      "pause",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "ranked",
+      2
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      2
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "wait",
+      30
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "retry",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "wait",
+      150
+    ],
+    [
+      "train0",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "next",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "next",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "review",
+      1
+    ]
+  ],
+  "mutated": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "至少需要 3 木材",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "进入夜晚"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "进入夜晚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 180,
+      "events": [
+        [
+          0,
+          "进入夜晚"
+        ],
+        [
+          60,
+          "温度 7"
+        ],
+        [
+          120,
+          "温度 2"
+        ],
+        [
+          180,
+          "温度 -3"
+        ],
+        [
+          180,
+          "失温"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 180,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "失温",
+      "paused": false,
+      "phase": "lost",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": -3,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "replay120": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "采集 +3",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 10
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "建成风棚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "建成风棚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 4
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 4
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "进入夜晚"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "进入夜晚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 360,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "进入夜晚"
+        ],
+        [
+          60,
+          "温度 14"
+        ],
+        [
+          120,
+          "温度 16"
+        ],
+        [
+          180,
+          "温度 18"
+        ],
+        [
+          240,
+          "温度 20"
+        ],
+        [
+          300,
+          "温度 22"
+        ],
+        [
+          360,
+          "温度 24"
+        ],
+        [
+          360,
+          "平安过夜"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 360,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "平安过夜",
+      "paused": false,
+      "phase": "won",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 124,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 24,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "replay30": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ]
+      ],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "采集 +3",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 10
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "建成风棚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ]
+      ],
+      "fires": [
+        0
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "建成风棚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": 1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 4
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 2,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 4
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "篝火落位",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "进入夜晚"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 0,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "进入夜晚",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 360,
+      "events": [
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "采集 +3"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "建成风棚"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "篝火落位"
+        ],
+        [
+          0,
+          "进入夜晚"
+        ],
+        [
+          60,
+          "温度 14"
+        ],
+        [
+          120,
+          "温度 16"
+        ],
+        [
+          180,
+          "温度 18"
+        ],
+        [
+          240,
+          "温度 20"
+        ],
+        [
+          300,
+          "温度 22"
+        ],
+        [
+          360,
+          "温度 24"
+        ],
+        [
+          360,
+          "平安过夜"
+        ]
+      ],
+      "fires": [
+        0,
+        1,
+        -1
+      ],
+      "flash": 0,
+      "frame": 360,
+      "gather": 4,
+      "graze": 0,
+      "heat": 5,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": true,
+      "note": "平安过夜",
+      "paused": false,
+      "phase": "won",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 124,
+      "shelter": 1,
+      "shield": false,
+      "site": -1,
+      "stage": 0,
+      "temp": 24,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "success": [
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ]
+  ]
+}

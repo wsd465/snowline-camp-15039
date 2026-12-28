@@ -1,0 +1,10 @@
+$ godot --path reference --audio-driver Dummy --fixed-fps 30 --disable-vsync --script res://tests/film.gd
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+render 30 frames=250 steps=500 phase=won hp=3 points=124
+$ godot --path reference --audio-driver Dummy --fixed-fps 120 --disable-vsync --script res://tests/film.gd
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+render 120 frames=1000 steps=500 phase=won hp=3 points=124

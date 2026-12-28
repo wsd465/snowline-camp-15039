@@ -1,0 +1,1982 @@
+{
+  "checks": [
+    {
+      "actual": [
+        false,
+        false
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "frame": 90,
+      "id": "R5.pause",
+      "ok": false,
+      "step": 3
+    },
+    {
+      "actual": 91,
+      "expected": 1,
+      "frame": 91,
+      "id": "R5.resume",
+      "ok": false,
+      "step": 5
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.twice",
+      "ok": true,
+      "step": 6
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "frame": 0,
+      "id": "R5.single",
+      "ok": true,
+      "step": 7
+    },
+    {
+      "actual": 7,
+      "expected": 1,
+      "frame": 0,
+      "id": "R2.boundary",
+      "ok": false,
+      "step": 12
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "frame": 0,
+      "id": "R1.cost",
+      "ok": false,
+      "step": 12
+    },
+    {
+      "actual": [
+        7,
+        7,
+        0,
+        7,
+        0
+      ],
+      "expected": [
+        1,
+        3,
+        0,
+        3,
+        0
+      ],
+      "frame": 0,
+      "id": "R6.once",
+      "ok": false,
+      "step": 15
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 0,
+      "id": "R6.cold",
+      "ok": true,
+      "step": 17
+    },
+    {
+      "actual": 0,
+      "expected": 3,
+      "frame": 0,
+      "id": "R6.turn",
+      "ok": false,
+      "step": 18
+    },
+    {
+      "actual": [
+        0,
+        1,
+        7
+      ],
+      "expected": [
+        0,
+        1,
+        2
+      ],
+      "frame": 0,
+      "id": "R6.restore",
+      "ok": false,
+      "step": 20
+    },
+    {
+      "actual": 0,
+      "expected": 3,
+      "frame": 0,
+      "id": "R6.order",
+      "ok": false,
+      "step": 25
+    },
+    {
+      "actual": "play",
+      "expected": "lost",
+      "frame": 360,
+      "id": "R5.loss",
+      "ok": false,
+      "step": 28
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 390,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "已收到输入 · night",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 4
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 360,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "已收到输入 · night",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 390,
+      "id": "R5.freeze",
+      "ok": false,
+      "step": 30
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.reset",
+      "ok": true,
+      "step": 31
+    },
+    {
+      "actual": "play",
+      "expected": "won",
+      "frame": 360,
+      "id": "R1.win",
+      "ok": false,
+      "step": 40
+    },
+    {
+      "actual": [
+        false,
+        0
+      ],
+      "expected": [
+        true,
+        0
+      ],
+      "frame": 510,
+      "id": "R5.lock",
+      "ok": false,
+      "step": 41
+    },
+    {
+      "actual": 0,
+      "expected": 1,
+      "frame": 510,
+      "id": "R3.first",
+      "ok": false,
+      "step": 41
+    },
+    {
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "frame": 870,
+      "id": "R3.training",
+      "ok": false,
+      "step": 51
+    },
+    {
+      "actual": 0,
+      "expected": 1,
+      "frame": 360,
+      "id": "R3.repeat",
+      "ok": false,
+      "step": 61
+    },
+    {
+      "actual": 0,
+      "expected": 2,
+      "frame": 720,
+      "id": "R3.second",
+      "ok": false,
+      "step": 71
+    },
+    {
+      "actual": [
+        0,
+        "play"
+      ],
+      "expected": [
+        3,
+        "won"
+      ],
+      "frame": 1080,
+      "id": "R3.final",
+      "ok": false,
+      "step": 81
+    },
+    {
+      "actual": [
+        -1,
+        "play"
+      ],
+      "expected": [
+        -1,
+        "won"
+      ],
+      "frame": 360,
+      "id": "R4.replay",
+      "ok": false,
+      "step": 84
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 360,
+      "id": "R4.change",
+      "ok": true,
+      "step": 84
+    },
+    {
+      "actual": -1,
+      "expected": 0,
+      "frame": 360,
+      "id": "R4.inspect",
+      "ok": false,
+      "step": 85
+    }
+  ],
+  "edge": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · remove",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · remove",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 7
+    }
+  ],
+  "failure": [
+    [
+      "ranked",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ]
+  ],
+  "firstDifference": -1,
+  "firstMutation": 0,
+  "inputs": [
+    [
+      "pause",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "wait",
+      90
+    ],
+    [
+      "pause",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "ranked",
+      2
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      2
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "remove",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "wind",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "wait",
+      30
+    ],
+    [
+      "wood",
+      1
+    ],
+    [
+      "retry",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "wait",
+      150
+    ],
+    [
+      "train0",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "next",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "next",
+      1
+    ],
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "review",
+      1
+    ]
+  ],
+  "mutated": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · hut",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 360,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "replay120": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · hut",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 360,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    }
+  ],
+  "replay30": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · hut",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · site",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 0,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 360,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · night",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 13
+    }
+  ],
+  "success": [
+    [
+      "wood",
+      4
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "hut",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "site",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "night",
+      1
+    ],
+    [
+      "wait",
+      360
+    ]
+  ]
+}

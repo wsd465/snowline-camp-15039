@@ -1,0 +1,130 @@
+{
+ "zeroBased": true,
+ "firstChangedStep": 0,
+ "firstRenderDifference": -1,
+ "steps": [
+  {
+   "step": 0,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "gather",
+    "note",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 1,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 2,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "shelter",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 3,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "shelter",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 4,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "shelter",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 5,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "shelter",
+    "site",
+    "wood"
+   ]
+  },
+  {
+   "step": 6,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "note",
+    "shelter",
+    "site"
+   ]
+  },
+  {
+   "step": 7,
+   "differentFields": [],
+   "mutationFields": [
+    "events",
+    "fires",
+    "gather",
+    "heat",
+    "shelter",
+    "site"
+   ]
+  },
+  {
+   "step": 8,
+   "differentFields": [],
+   "mutationFields": [
+    "elapsed",
+    "events",
+    "fires",
+    "frame",
+    "gather",
+    "heat",
+    "note",
+    "phase",
+    "score",
+    "shelter",
+    "site",
+    "temp"
+   ]
+  }
+ ]
+}
